@@ -1,0 +1,32 @@
+# bin
+/bin/
+
+# binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# test binary
+*.test
+
+# go build output
+*.out
+
+# vendor (если используешь)
+vendor/
+
+# IDE files
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# env files
+.env
